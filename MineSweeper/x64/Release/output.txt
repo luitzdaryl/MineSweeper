@@ -1,0 +1,36 @@
+<Print GameState> : Standby
+<Load BoardFile board1.txt> : Success
+<LeftClick 0 0> : Failed
+<StartGame> : Success
+<Print GameBoard> : 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+<Print GameAnswer> : 
+0 0 0 0 0 0 0 0 0 
+0 0 0 1 1 1 0 0 0 
+0 0 0 1 X 1 0 0 0 
+1 1 1 1 1 1 1 1 1 
+2 X 1 0 0 1 2 X 1 
+X 3 2 1 0 2 X 3 1 
+1 2 X 1 1 3 X 2 0 
+0 1 1 1 1 X 3 3 2 
+0 0 0 0 1 1 2 X X 
+<Print GameState> : Playing
+<LeftClick 1 1> : Success
+<Print GameBoard> : 
+0 0 0 0 0 0 0 0 0 
+0 0 0 1 1 1 0 0 0 
+0 0 0 1 # 1 0 0 0 
+1 1 1 # # # 1 1 1 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 
+# # # # # # # # # 

@@ -1,0 +1,9 @@
+Print GameState
+Load BoardFile board1.txt
+LeftClick 0 0
+StartGame
+Print GameBoard
+Print GameAnswer
+Print GameState
+LeftClick 1 1
+Print GameBoard
